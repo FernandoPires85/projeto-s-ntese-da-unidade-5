@@ -1,0 +1,94 @@
+/* =========================================
+ 1. ESTILOS BASE (Mobile First - Aula 14)
+ ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+/* =========================================
+ 2. MENU E INTERATIVIDADE (Aula 12)
+ ========================================= */
+.header {
+  background-color: #2c3e50;
+  padding: 1rem;
+  color: white;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+  transition: color 0.3s ease; /* Animação suave */
+}
+
+.menu a:hover {
+  color: #3498db; /* Interatividade no hover */
+}
+
+/* =========================================
+   3. LAYOUT FLEXBOX (Aula 11)
+   ========================================= */
+.container {
+  padding: 2rem;
+}
+
+.grid-servicos {
+  display: flex;
+  flex-direction: column; /* MOBILE FIRST: Empilhado em coluna */
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease; /* Aula 12: Preparando animação */
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Aula 12: Animação ao passar o mouse */
+  border-bottom: 4px solid #3498db;
+}
+
+.icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* =========================================
+   4. MEDIA QUERIES (Aula 13 e 14)
+   ========================================= */
+
+/* Quando a tela for maior que 768px (Tablets e Desktops) */
+@media (min-width: 768px) {
+  .grid-servicos {
+    flex-direction: row; /* Transição: de Coluna para Linha */
+    justify-content: center;
+  }
+
+  .card {
+    flex: 1; /* Faz os cards terem larguras iguais */
+    max-width: 300px;
+  }
+}
